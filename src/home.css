@@ -1,0 +1,217 @@
+.hero svg {
+	width: 2rem;
+	height: 2rem;
+	fill: var(--clr-white);
+}
+
+.home-page {
+	background: var(--clr-navy2);
+	background-image: url(./Images/img1.png);
+	background-size: cover;
+	/* background-size: 100%; */
+	background-position: center;
+	background-blend-mode: multiply;
+	background-attachment: fixed;
+
+	min-height: 100vh;
+	min-width: 100vw;
+
+	/* mask: linear-gradient(
+        0deg,
+        transparent,
+        white 5% 95%,
+        white
+    ); */
+}
+
+.hero {
+	/* border: 2px solid red; */
+	padding-top: 8rem;
+	display: flex;
+	flex-direction: column;
+	/* align-items: center; */
+	width: 100%;
+}
+
+.hero .content h1 {
+	font-size: 4rem;
+	line-height: .9;
+	letter-spacing: -0.08rem;
+	/* text-align: center; */
+	margin-bottom: 2rem;
+}
+
+.hero .content p {
+	/* text-align: center; */
+	margin-bottom: 2rem;
+	font-size: .9rem;
+}
+
+/* Buttons */
+.cta-buttons {
+	display: flex;
+	/* justify-content: center; */
+	gap: 2rem;
+}
+
+.cta-buttons button {
+	display: flex;
+	gap: .5rem;
+	font-weight: 500;
+}
+
+.cta-buttons button i {
+	/* border: 2px solid red; */
+	margin-bottom: -2rem;
+}
+
+.cta-buttons button svg {
+	width: 1.4rem;
+}
+
+.cta-buttons button:nth-child(2) {
+	color: var(--clr-blue-shade2);
+
+	background-image: linear-gradient(to right, var(--clr-blue6) 0%, var(--clr-blue2)  51%, var(--clr-blue6)  100%);
+}
+
+.cta-buttons button:nth-child(2) svg {
+	fill: var(--clr-blue-shade2);
+}
+
+
+.hero .appraisal {
+	/* border: 2px solid red; */
+	/* width: 100%; */
+	margin-top: 2rem;
+	display: flex;
+	align-items: start;
+	justify-content: start;
+	gap: 2rem;
+	/* margin-bottom: 2rem; */
+}
+
+.hero .appraisal > div {
+	/* border: 2px solid red;  */
+	/* flex: 1; */
+	display: flex;
+	align-items: start;
+	justify-content: center;
+	gap: .5rem;
+	width: 9rem;
+	padding: 0;
+}
+
+.hero .appraisal > div:first-child {
+	justify-content: start;
+}
+
+.hero .appraisal p {
+	font-size: .6rem;
+}
+
+.hero .appraisal svg {
+	fill: var(--clr-blue2);
+}
+
+
+
+/* Infinite Carousel */
+.partner-carousel svg {
+	width: 4rem;
+	height: 4rem;
+}
+
+.ndc-partners .partner-carousel svg {
+	width: 6rem;
+	height: 6rem;
+}
+
+.ndc-partners .partner-carousel {
+	margin-top: 5rem;
+}
+
+.partner-carousel {
+	/* border-block: 4px solid lime; */
+	margin-inline: auto;
+	max-width: 100%;
+	margin-top: 2rem;
+	/* position: relative; */
+}
+
+.partner-carousel[data-animated="true"] {
+	overflow: hidden;
+	mask: linear-gradient(
+        90deg,
+        transparent,
+        white 20% 80%,
+        transparent
+    );
+}
+
+.carousel-inner {
+	/* border: 2px solid red; */
+	display: flex;
+	align-items: center;
+	gap: 6rem;
+	flex-wrap: wrap;
+	margin-inline: auto;
+}
+
+.carousel-inner li {
+	flex: 0 0 auto;
+}
+
+.partner-carousel[data-animated="true"] .carousel-inner {
+	flex-wrap: nowrap;
+	width: max-content;
+
+	animation: carousel var(--_animation-duration) linear infinite var(--_animation-direction);
+}
+
+.carousel[data-direction="right"] {
+    --_animation-direction: reverse;
+}
+
+.carousel[data-direction="left"] {
+    --_animation-direction: forwards;
+}
+
+
+.carousel[data-speed="fast"] {
+    --_animation-duration: 10s;
+}
+
+.carousel[data-speed="medium"] {
+    --_animation-duration: 30s;
+}
+
+.carousel[data-speed="slow"] {
+    --_animation-duration: 90s;
+}
+
+@keyframes carousel {
+	to {
+		transform: translateX(calc(-50% - 3rem));
+	}
+}
+
+
+
+
+.sect-2 {
+	background: transparent;
+	background-image: url(./Images/img7.jpg);
+	background-size: cover;
+	background-attachment: fixed;
+	background-position: center;
+	min-height: 120vh;
+	padding-top: 5rem;
+
+	/* mask: linear-gradient(
+        0deg,
+        transparent,
+        white 5% 95%,
+        transparent
+    ); */
+}
