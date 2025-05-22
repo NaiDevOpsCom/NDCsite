@@ -30,16 +30,11 @@
 }
 
 .events-categories .category {
-	/* border: 1px solid var(--clr-gray2); */
-	/* border-bottom: none; */
 	border-radius: var(--radius-card);
-	/* background: var(--clr-gray3); */
-	display: grid;grid-template-rows: 1fr 1.5fr;
+	display: grid;grid-template-rows: 1fr 1.7fr;
 
-	/* filter: drop-shadow(.2rem .2rem .2rem var(--clr-navy2)); */
 	box-shadow: .5rem .5rem .8rem var(--clr-navy2),
 	inset .5rem .5rem 2rem  var(--clr-gray3);
-	/* box-shadow: inset .5rem .5rem .5rem var(--clr-gray); */
 }
 
 .category header {
@@ -89,11 +84,12 @@
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: space-between;
+	gap: 1rem 0;
 }
 
 .category .image .keywords span {
 	color: var(--clr-blue6);
-	color: var(--clr-gray);
+	color: var(--clr-blue6);
 	font-size: .8rem;
 	backdrop-filter: blur(10px);
 	padding-block: .2rem;
