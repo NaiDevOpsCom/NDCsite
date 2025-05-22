@@ -335,6 +335,7 @@ canvas {
 	top: 148%;
 	left: 0;
 	border-radius: var(--radius-card2);
+	border: 1px solid var(--clr-blue2-light);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -346,11 +347,12 @@ canvas {
 	); */
 	/* backdrop-filter: blur(10px); */
 
-	background: var(--clr-blue2-deep);
+	/* background: var(--clr-blue2-deep); */
+	background: var(--clr-dark1);
 	background-image: linear-gradient(
-        60deg,
-        var(--clr-blu2-light2) 70%,
-        var(--clr-blue2-light)
+        240deg,
+        var(--clr-blue6-light) -10% 70%,
+        var(--clr-blue2-light) 110%
     );
 
 	display: none;

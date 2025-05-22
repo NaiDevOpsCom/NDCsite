@@ -497,13 +497,13 @@
 	border-radius: calc(var(--radius-card) + 2.5px);
 	background-image: conic-gradient(
         from 155deg,
-        var(--clr-analogous1),
+        var(--clr-blue6),
 		var(--clr-blue2) 45deg 110deg,
-		var(--clr-white) 160deg,
-		var(--clr-analogous1) 165deg,
+		var(--clr-blue6) 160deg,
+		var(--clr-blue2) 165deg,
         transparent 180deg,
         transparent 320deg,
-        var(--clr-analogous1)
+        var(--clr-blue6)
     );
 	filter: blur(2px);
 }
@@ -551,8 +551,57 @@
 }
 
 
-/* FAQs */
 
+/* REVIEWS */
+.reviews {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(20rem, 30rem));
+	justify-content: space-around;
+	gap: 4rem;
+}
+
+.review {
+	border: 1px solid var(--clr-gray);
+	border-radius: var(--radius-card2);
+	padding: 1rem;
+}
+
+.review .stars {
+	display: flex;
+	align-items: center;
+}
+
+.review p {
+	margin-block: 1rem 1.5rem;
+	font-size: .8rem;
+}
+
+.reviewer {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.reviewer .img {
+	width: 3rem;
+	aspect-ratio: 1/1;
+	border-radius: 50%;
+	overflow: hidden;
+	border: 1px solid var(--clr-blue2-light);
+}
+
+.reviewer .name {
+	font-size: 1rem;
+}
+
+.reviewer .description {
+	font-size: .8rem;
+	color: var(--clr-gray);
+}
+
+
+
+/* FAQs */
 .faqs h2 {
 	line-height: 1;
 }
@@ -615,35 +664,3 @@
 }
 
 
-
-
-
-/* TIMELINE */
-.timeline {
-	border-left: 3px solid #61DAFB; /* DevOps blue accent */
-	padding-left: 1.5rem;
-	margin-left: 1rem;
-  }
-  
-  .timeline-item {
-	position: relative;
-	margin-bottom: 2rem;
-  }
-  
-  .timeline-item time {
-	display: block;
-	font-weight: bold;
-	color: #61DAFB;
-	margin-bottom: 0.5rem;
-  }
-  
-  .timeline-item::before {
-	content: "";
-	position: absolute;
-	left: -2.05rem;
-	top: 0.3rem;
-	width: 12px;
-	height: 12px;
-	border-radius: 50%;
-	background: #61DAFB;
-  }
