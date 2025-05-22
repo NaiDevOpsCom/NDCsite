@@ -337,11 +337,22 @@ document.addEventListener("DOMContentLoaded", () => {
 				if (iconSpan) {
 					gsap.to(iconSpan, {
 						rotate: "0deg",
-						color: '' // Resets to the original color defined in CSS
+						color: '', // Resets to the original color defined in CSS
+						duration: animationOutDuration
 					});
 				}
 			}
-			popup.style.display = "none";
+
+			if (popup.style.display === "flex" && correspondingNavItem) {
+				gsap.to(popup, {
+					opacity: 0,
+					yPercent: -10,
+					duration: animationOutDuration,
+					onComplete: () => {
+						popup.style.display = "none";
+					}
+				});
+			}
 		});
 	}
 
@@ -358,25 +369,44 @@ document.addEventListener("DOMContentLoaded", () => {
 
 		if (targetPopup.style.display === "flex") {
 			// Popup is currently open, so close it
-			targetPopup.style.display = "none";
+			gsap.to(targetPopup, {
+				opacity: 0,
+				yPercent: -10,
+				duration: animationOutDuration,
+				onComplete: () => {
+					targetPopup.style.display = "none";
+				}
+			});
 			if (isFaqItem && iconSpan) {
 				gsap.to(iconSpan, {
 					rotate: "0deg",
-					color: '' // Reset to original CSS color
+					color: '', // Reset to original CSS color
+					duration: animationOutDuration
 				});
 			}
 		} else {
 			// Popup is currently closed. Close all others first, then open this one.
 			closeAllPopups();
 
-			targetPopup.style.display = "flex"; // Open targeted popup
+			gsap.set(targetPopup, {
+				opacity: 0,
+				yPercent: -10
+			});
+			targetPopup.style.display = "flex";
+
 			if (isFaqItem && iconSpan) {
 				const activeColor = getCssVariableValue('--clr-blue2') || 'blue'; // Use CSS variable, fallback to 'blue'
 				gsap.to(iconSpan, {
 					rotate: "45deg",
-					color: activeColor
+					color: activeColor,
+					duration: animationInDuration
 				});
 			}
+			gsap.to(targetPopup, {
+				opacity: 1,
+				yPercent: 0,
+				duration: animationInDuration
+			});
 		}
 	}
 

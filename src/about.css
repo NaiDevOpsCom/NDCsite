@@ -552,12 +552,6 @@
 
 
 /* FAQs */
-/* .faqs .container{
-	background: var(--clr-black);
-	border-radius: var(--radius-card2);
-	padding-inline: 1rem;
-	padding-block: 2rem;
-} */
 
 .faqs h2 {
 	line-height: 1;
@@ -583,10 +577,9 @@
 	transform: translateY(20px);
 }
 
-/* .faq:active > span,
-.faq:focus > span {
-	transform: rotate(45deg);
-} */
+.faq .icon {
+	font-size: 1.3rem;
+}
 
 .faq > div:nth-child(1) {
 	display: flex;
