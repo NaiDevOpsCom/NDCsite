@@ -353,6 +353,8 @@ document.addEventListener("DOMContentLoaded", () => {
 					}
 				});
 			}
+
+			correspondingNavItem.style.zIndex = '';
 		});
 	}
 
@@ -375,6 +377,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				duration: animationOutDuration,
 				onComplete: () => {
 					targetPopup.style.display = "none";
+					navItem.style.zIndex = '';
 				}
 			});
 			if (isFaqItem && iconSpan) {
@@ -388,6 +391,7 @@ document.addEventListener("DOMContentLoaded", () => {
 			// Popup is currently closed. Close all others first, then open this one.
 			closeAllPopups();
 
+			navItem.style.zIndex = "10";
 			gsap.set(targetPopup, {
 				opacity: 0,
 				yPercent: -10

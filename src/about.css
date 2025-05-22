@@ -600,11 +600,16 @@
 
 	border: 1px solid var(--clr-blue2-light);
 	border-radius: var(--radius-card2);
-	background: var(--clr-blue2-light2);
+	background: var(--clr-dark1);
+	background-image: linear-gradient(
+        240deg,
+        var(--clr-blue6-light) -10% 70%,
+        var(--clr-blue2-light) 110%
+    );
 	backdrop-filter: blur(20px);
   	-webkit-backdrop-filter: blur(20px); /* For Safari */
 
-	z-index: 100;
+	z-index: 50;
 
 	display: none;
 }
