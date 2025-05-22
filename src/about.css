@@ -218,14 +218,12 @@
 .manager .info {
 	display: flex;
 	flex-direction: column;
-	/* gap: .5rem; */
 	width: 100%;
-	padding: 1rem;
 }
 
-.manager .name,
-.manager .position {
+.manager .name-position {
 	text-align: center;
+	padding: 0 1rem;
 }
 
 .manager .name {
@@ -235,7 +233,6 @@
 
 .manager .position {
 	color: var(--clr-gray);
-	border-bottom: 1px solid var(--clr-gray2);
 	padding-bottom: .8rem;
 }
 
@@ -246,6 +243,10 @@
 	justify-content: space-between;
 	gap: .5rem;
 	margin-top: .5rem;
+	border-top: 1px solid var(--clr-gray2);
+	border-radius: var(--radius-card2);
+	padding: .5rem 1rem;
+	background: var(--clr-blue6-light);
 }
 
 .manager .info .socials a {
@@ -572,8 +573,20 @@
 	cursor: pointer;
 
 	position: relative;
-	z-index: 1;
+	/* z-index: 1; */
+
+	transition: all .3s;
 }
+
+.faq:active {
+	box-shadow: inset 5px 5px 5px var(--clr-white);
+	transform: translateY(20px);
+}
+
+/* .faq:active > span,
+.faq:focus > span {
+	transform: rotate(45deg);
+} */
 
 .faq > div:nth-child(1) {
 	display: flex;
@@ -594,12 +607,15 @@
 
 	border: 1px solid var(--clr-blue2-light);
 	border-radius: var(--radius-card2);
+	background: var(--clr-blue2-light2);
 	backdrop-filter: blur(20px);
+  	-webkit-backdrop-filter: blur(20px); /* For Safari */
 
-	z-index: 10;
+	z-index: 100;
 
-	/* display: none; */
+	display: none;
 }
+
 
 
 

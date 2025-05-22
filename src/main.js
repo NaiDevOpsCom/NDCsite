@@ -299,64 +299,109 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-	// NAVBAR POPUPS
-	const navs = Array.from(document.querySelectorAll(".nav-link"));
+	// NAVBAR POPUPS 
+
+	/**
+	 * Select all elems with popups
+	 * Close all popups
+	 * Toggle popups, open if closed and close if open
+	 * Prevent bubbling up
+	 * Prevent popup from closing when clicking inside it
+	*/
+
+	// const navs = Array.from(document.querySelectorAll(".nav-link")); // Keep if used for other nav-specific logic
 	const navsWithPopup = Array.from(document.querySelectorAll(".nav-link:has(.pop-up), .faq"));
-	// const navsWithPopup = [];
-	const navPopups = Array.from(document.querySelectorAll(".nav-link .pop-up, .faq-popup"));
+	const navPopups = Array.from(document.querySelectorAll(".nav-link .pop-up, .faq .faq-popup"));
 
-	// navs.forEach((nav) => {
-	// 	let popupInside = nav.querySelector(".pop-up")
-	// 	if (popupInside) {
-	// 		navsWithPopup.push(nav);
-	// 	}
-	// });
+	// console.log("navsWithPopup:", navsWithPopup);
+	// console.log("navPopups:", navPopups);
 
-	console.log(navs);
-	console.log(navsWithPopup);
-	console.log(navPopups);
+	/**
+	 * Retrieves the value of a CSS custom property (variable) from the root element.
+	 * @param {string} variableName - The name of the CSS variable (e.g., '--clr-blue2').
+	 * @returns {string} The value of the CSS variable.
+	*/
+	function getCssVariableValue(variableName) {
+		return getComputedStyle(document.documentElement).getPropertyValue(variableName).trim();
+	}
 
 	// Close all popups
 	function closeAllPopups() {
-		navPopups.forEach(popup => {
-			// popup.style.display = "none";
-			// gsap.to(popup, {
-			// 	display: "none"
-			// });
+		navPopups.forEach((popup, index) => {
+			// Check if this popup was actually open before trying to animate its corresponding icon
+			const correspondingNavItem = navsWithPopup[index]; // The item that triggers/contains this popup
+
+			if (popup.style.display === "flex" && correspondingNavItem && correspondingNavItem.classList.contains("faq")) {
+				// Find the '+' span within this specific FAQ item
+				const iconSpan = correspondingNavItem.querySelector('.icon');
+				if (iconSpan) {
+					gsap.to(iconSpan, {
+						rotate: "0deg",
+						color: '' // Resets to the original color defined in CSS
+					});
+				}
+			}
+			popup.style.display = "none";
 		});
 	}
 
+	// Toggle a specific popup (open if closed, close if open)
+	function togglePopup(navItem, popupIndex) {
+		const targetPopup = navPopups[popupIndex];
+		const isFaqItem = navItem.classList.contains("faq");
+		let iconSpan = null;
 
-	// Open popup
-	function openNavPopup(index) {
-		closeAllPopups();  // Hide all popups first
+		if (isFaqItem) {
+			// Find the '+' span within the clicked FAQ item (navItem)
+			iconSpan = navItem.querySelector('.icon');
+		}
 
-		navPopups[index].style.display = "flex";  // Open targeted popup
+		if (targetPopup.style.display === "flex") {
+			// Popup is currently open, so close it
+			targetPopup.style.display = "none";
+			if (isFaqItem && iconSpan) {
+				gsap.to(iconSpan, {
+					rotate: "0deg",
+					color: '' // Reset to original CSS color
+				});
+			}
+		} else {
+			// Popup is currently closed. Close all others first, then open this one.
+			closeAllPopups();
+
+			targetPopup.style.display = "flex"; // Open targeted popup
+			if (isFaqItem && iconSpan) {
+				const activeColor = getCssVariableValue('--clr-blue2') || 'blue'; // Use CSS variable, fallback to 'blue'
+				gsap.to(iconSpan, {
+					rotate: "45deg",
+					color: activeColor
+				});
+			}
+		}
 	}
 
-	// Add Clickj event to each nav
-	navsWithPopup.forEach((nav, index) => {
-		nav.addEventListener("click", (event) => {
-			console.log(`Nav ${index} clicked`);
-
-			// Prevent click from bubbling up to the document
-			event.stopPropagation();
-			openNavPopup(index);
+	// Add Click event to each nav/faq item that has a popup
+	navsWithPopup.forEach((navItem, index) => {
+		navItem.addEventListener("click", (event) => {
+			// console.log(`Item ${index} clicked:`, navItem);
+			event.stopPropagation(); // Prevent click from bubbling up to the document
+			togglePopup(navItem, index);
 		});
 	});
 
 	// Close Popups when clicking outside
 	document.addEventListener("click", () => {
+		// console.log("Document clicked, closing all popups.");
 		closeAllPopups();
 	});
 
 	// Prevent popup from closing when clicking inside it
 	navPopups.forEach(popup => {
 		popup.addEventListener("click", (event) => {
-			// Prevent the click from bubbling up to the document
-			event.stopPropagation();
+			event.stopPropagation(); // Prevent the click from bubbling up to the document
 		});
 	});
+
 
 
 	// HEADER NAV COLOR

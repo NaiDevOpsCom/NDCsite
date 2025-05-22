@@ -24,13 +24,14 @@
 	--clr-blue6: #F0F8FF;  /* Alice blue */
 	--clr-blue7: #7FFFD4;  /* Aquamarine */
 	--clr-blue8: #5b7184;  /* Alice blue */
-
+	
 	--clr-blue2-light: rgba(24, 119, 242, .5);  /* Facebook Blue */
 	--clr-blue2-light2: rgba(0, 40, 92, 0.39);  /* Facebook Blue */
+	--clr-blue6-light: rgba(240, 248, 255, 0.1);  /* Alice blue */
 	--clr-navy1-light: rgba(0, 34, 68, .4);  /* College Navy */
 	--clr-black-light: rgba(0, 0, 0, 0.3);
 	--clr-blue2-deep: rgba(0, 40, 92, 0.9);  /* Facebook Blue */
-
+	
 	--clr-blue-tint1: #e2eefd;  
 	--clr-blue-tint2: #6faaf7;  
 
@@ -127,6 +128,7 @@ body {
 	/* font-family: Oswald, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
 	font-weight: 400;
 	overflow-x: hidden;
+	/* position: relative; */
 }
 
 ::-webkit-scrollbar {
