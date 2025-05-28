@@ -74,7 +74,8 @@ class EventCardTimeUpdater {
 
 		// Convert start and end times to the user's local time string
 		this.startTimeElement.textContent = this.startDate.toLocaleTimeString(undefined, timeOptions);
-		this.endTimeElement.textContent = this.endDate.toLocaleTimeString(undefined, dateOptions);
+		this.endTimeElement.textContent = this.endDate.toLocaleTimeString(undefined, timeOptions);
+		// this.endTimeElement.textContent = this.endDate.toLocaleTimeString(undefined, dateOptions);
 
 		// Check if the date changes for the user
 		const localStartDateStr = this.startDate.toLocaleDateString();

@@ -213,6 +213,7 @@ canvas {
 .letters .letter {
 	transform: rotateX(90deg);
 	opacity: .4;
+	/* height: 100%; */
 }
 
 .letters .letter img {

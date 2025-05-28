@@ -14,7 +14,8 @@
 
 .about {
 	background: var(--clr-navy2);
-	background-image: url(./Images/img1.png);
+	/* background: var(--clr-blue6); */
+	background-image: url(./Images/bg6.jpg);
 	background-size: cover;
 	background-attachment: fixed;
 	background-position: center;
@@ -41,7 +42,7 @@
 } */
 
 .about-card {
-	backdrop-filter: blur(2px);
+	backdrop-filter: blur(20px);
 	padding: 2rem 1rem;
 	border: 1.5px solid var(--clr-gray2);
 	border-radius: var(--radius-card2);
@@ -339,6 +340,7 @@
 	padding: 1rem;
 	width: 100%;
 	height: 100%;
+	backdrop-filter: blur(20px);
 }
 
 .why-partner > div:nth-child(2) > div svg {
@@ -378,7 +380,7 @@
 	padding: 1rem;
 	display: flex;
 	flex-direction: column;
-	/* align-items: center; */
+	backdrop-filter: blur(20px);	
 }
 
 .partner-card svg {
@@ -448,11 +450,12 @@
 	align-items: center;
 	gap: .8rem;
 	width: 70%;
+	backdrop-filter: blur(20px);
 }
 
 .partner-types > div svg {
 	color: var(--clr-blue2);
-	filter: drop-shadow(0 0 2px var(--clr-analogous1));
+	/* filter: drop-shadow(0 0 2px var(--clr-blue6)); */
 	width: 2.5rem;
 	height: 2.5rem;
 }
@@ -564,6 +567,7 @@
 	border: 1px solid var(--clr-gray);
 	border-radius: var(--radius-card2);
 	padding: 1rem;
+	backdrop-filter: blur(20px);
 }
 
 .review .stars {
@@ -602,6 +606,10 @@
 
 
 /* FAQs */
+.faqs {
+	margin-bottom: 7rem;
+}
+
 .faqs h2 {
 	line-height: 1;
 }
@@ -700,6 +708,7 @@ footer .btn-nav::before {
 		transparent ,
 		var(--clr-black)
 	);
+	font-size: 0;
 }
 
 .footer-title h1 {
@@ -709,10 +718,28 @@ footer .btn-nav::before {
 	line-height: .75;
 	background: var(--clr-black);
 	letter-spacing: 1rem;
+	white-space: nowrap;
 
 	mask: linear-gradient(
 		180deg,
 		transparent ,
 		var(--clr-black)
 	);
+
+	position: relative;
+ 	left: 50%;
+  	transform: translateX(-50%);
+	display: inline-block;
+}
+
+
+
+
+/* FOOT */
+.foot {
+	background: var(--clr-navy2);
+	background-image: url(./Images/bg6.jpg);
+	background-size: cover;
+	background-attachment: fixed;
+	background-blend-mode: multiply;
 }
