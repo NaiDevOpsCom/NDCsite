@@ -433,8 +433,17 @@
 
 /* Tour Cards */
 .tour-card .edition {
-	text-align: left;
-	margin-bottom: .5rem;
+	/* text-align: left; */
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin-bottom: .8rem;
+	font-size: 1.4rem;
+}
+
+.tour-card .edition svg {
+	width: 2rem;
+	height: 2rem;
 }
 
 .tour-card {
