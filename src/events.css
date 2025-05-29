@@ -182,7 +182,8 @@
 }
 
 /* Event Cards */
-.event-cards {
+.event-cards,
+.tour-cards {
 	overflow-x: auto;
 	display: flex;
 	gap: 4rem;
@@ -200,7 +201,7 @@
 	
 /* Event Cards */
 .event-card {
-	flex: 0 0 35rem;
+	flex: 0 0 40rem;
 	/* border: 1px solid var(--clr-black); */
 	border-radius: var(--radius-card);
 	background: var(--clr-blue2);
@@ -209,7 +210,7 @@
 }
 
 .event-card:hover {
-	transform: translateY(-5px);
+	/* transform: translateY(-5px); */
 	box-shadow: 5px 5px 10px var(--clr-black),
 	0 0 12px var(--clr-blue2);
 }
@@ -310,6 +311,7 @@
 .event-card .venue-tech {
 	display: grid;
 	grid-template-columns: 1fr 1.5fr;
+	gap: .5rem;
 	margin-bottom: 2rem;
 }
 
@@ -355,6 +357,22 @@
 	display: flex;
 	align-items: center;
 	gap: .5rem;
+}
+
+/* .event-card .venue {
+	padding-right: 1rem;
+} */
+
+.event-card .venue a {
+	border-bottom: 1px dashed var(--clr-black);
+	transition-property: border-color, border-style, color;
+	transition-duration: .3s;
+	transition-timing-function: ease-in-out;
+}
+
+.event-card .venue a:hover {
+	border-bottom: 1px solid var(--clr-blue2);
+	color: var(--clr-blue2);
 }
 
 .event-card .venue span {
@@ -411,6 +429,22 @@
 .event-card .btn-cta2:active {
 	box-shadow: inset 5px 5px 10px var(--clr-blue6);
 }
+
+
+/* Tour Cards */
+.tour-card .edition {
+	text-align: left;
+	margin-bottom: .5rem;
+}
+
+.tour-card {
+	flex: 0 0 40rem;
+}
+
+
+
+
+
 
 
 

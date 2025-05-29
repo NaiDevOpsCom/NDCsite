@@ -250,6 +250,11 @@ canvas {
 		var(--clr-blue6) -10%,
 		var(--clr-blue2-light) 110%
 	);
+	/* background-image: linear-gradient(
+		135deg,
+		var(--clr-blue6) -10% 50%,
+		var(--clr-blue2-light) 50% 110%
+	); */
 
 	display: flex;
 	flex-direction: column;
@@ -265,6 +270,11 @@ canvas {
 		var(--clr-blue6) -10%,
 		var(--clr-blue2-light) 110%
 	);
+	/* background-image: linear-gradient(
+		315deg,
+		var(--clr-blue6) -10% 50%,
+		var(--clr-blue2-light) 50% 110%
+	); */
 }
 
 .revealers h1 {
