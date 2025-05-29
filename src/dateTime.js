@@ -70,7 +70,7 @@ class EventCardTimeUpdater {
 	updateDisplay() {
 		// Use "undefined" to respect the user's locale and formatting preferences.
 		const timeOptions = { hour: "numeric", minute: "2-digit", hour12: true };
-		const dateOptions = { month: "long", day: "numeric"}  // Year is often not needed if it's the same
+		const dateOptions = { month: "long", day: "2-digit"}  // Year is often not needed if it's the same
 
 		// Convert start and end times to the user's local time string
 		this.startTimeElement.textContent = this.startDate.toLocaleTimeString(undefined, timeOptions);
@@ -93,7 +93,7 @@ class EventCardTimeUpdater {
 			// Dates are the same: Display a single date.
 			const formattedDate = this.startDate.toLocaleDateString(undefined, {
 				month: "long",
-				day: "numeric",
+				day: "2-digit",
 				year: "numeric"
 			}).split(' ');
 

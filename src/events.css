@@ -151,22 +151,29 @@
 
 
 /* UPCOMING EVENTS */
-/* Event Card */
+.upcoming > h3 {
+	font-size: 1.5rem;
+	margin-bottom: 1rem;
+}
+
+/* Event Cards */
 .event-cards {
 	overflow-x: auto;
 	display: flex;
 	gap: 4rem;
-
+	
 	mask: linear-gradient(
 		90deg,
 		transparent,
 		var(--clr-blue6) 2% 95%,
 		transparent
 	);
-
+		
 	padding: 1rem .5rem;
+	margin-bottom: 3rem;
 }
-
+	
+/* Event Cards */
 .event-card {
 	flex: 0 0 35rem;
 	/* border: 1px solid var(--clr-black); */
@@ -177,7 +184,9 @@
 }
 
 .event-card:hover {
-	transform: translateY(-5px) scale(1.01);
+	transform: translateY(-5px);
+	box-shadow: 5px 5px 10px var(--clr-black),
+	0 0 12px var(--clr-blue2);
 }
 
 .event-card svg {
@@ -238,7 +247,7 @@
 
 .event-card .date .month {
 	text-transform: uppercase;
-	font-weight: 600;
+	font-weight: 900;
 	font-size: .9rem;
 }
 
@@ -249,7 +258,8 @@
 }
 
 .event-card .date .year {
-	font-size: .7rem;
+	font-size: .8rem;
+	font-weight: 600;
 }
 
 .event-card .time {
@@ -348,7 +358,7 @@
 	aspect-ratio: 1/1;
 	border-radius: 50%;
 	overflow: hidden;
-	border: 1px solid var(--clr-blue2-light);
+	border: 1px solid var(--clr-blue2);
 }
 
 .event-card .speaker .description {
