@@ -27,7 +27,9 @@
 	
 	--clr-blue2-light: rgba(24, 119, 242, .5);  /* Facebook Blue */
 	--clr-blue2-light2: rgba(0, 40, 92, 0.39);  /* Facebook Blue */
+	--clr-blue2-light3: rgba(24, 119, 242, .2);  /* Facebook Blue */
 	--clr-blue6-light: rgba(240, 248, 255, 0.1);  /* Alice blue */
+	--clr-blue6-light2: rgba(240, 248, 255, 0.2);  /* Alice blue */
 	--clr-navy1-light: rgba(0, 34, 68, .4);  /* College Navy */
 	--clr-black-light: rgba(0, 0, 0, 0.3);
 	--clr-blue2-deep: rgba(0, 40, 92, 0.9);  /* Facebook Blue */
@@ -304,8 +306,14 @@ canvas {
 	top: 0;
 	left: 0;
 	width: 100%;
-	backdrop-filter: blur(20px);
+	backdrop-filter: blur(200px);
 	padding-block: .5rem;
+
+	/* background-image: linear-gradient(
+		135deg,
+		var(--clr-blue2) 50%,
+		var(--clr-blue6) 50%
+	); */
 
 	z-index: 10;
 }

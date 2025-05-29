@@ -16,12 +16,6 @@
 	min-height: 100vh;
 	min-width: 100vw;
 
-	/* mask: linear-gradient(
-        0deg,
-        transparent,
-        white 5% 95%,
-        white
-    ); */
 	position: relative;
 }
 
