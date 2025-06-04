@@ -8,7 +8,9 @@
 :root {
 	line-height: calc(1em + 0.5rem);
 
-	font-size: clamp(0.75rem, 0.4211rem + 1.6447vw, 1rem);
+	/* font-size: clamp(0.75rem, -0.8947rem + 8.2237vw, 7rem); */
+	font-size: clamp(0.75rem, 0.4211rem + 1.6447vw, 1.0rem);
+	/* font-size: clamp(1rem, 0.75rem + 0.5vw, 1.25rem); */
 
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
@@ -93,6 +95,8 @@
 	--gap-7: 6rem;
 
 
+	/* Heights */
+	--header-height: 0px;
 
 	--primary-color-hue: 252;
 
@@ -251,12 +255,20 @@ canvas {
 
 .letters > div {
 	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
 }
 
 .letters .letter {
 	transform: rotateX(90deg);
 	opacity: .25;
-	/* height: 100%; */
+	
+	mask: linear-gradient(
+		transparent,
+		var(--clr-blue6) 20% 80%,
+		transparent
+	);
 }
 
 .letters .letter img {
@@ -380,7 +392,6 @@ canvas {
 	font-family: "Bebas Neue", sans-serif;
 	font-family: Inter;
 	text-transform: uppercase;
-	font-size: 1.2rem;
 	font-size: 1rem;
 	font-weight: 600;
 	position: fixed;
@@ -416,12 +427,13 @@ canvas {
 
 .main-header .logo-box .logo {
 	/* border: 2px solid slateblue; */
-	width: 8rem;
+	width: 6rem;
 	margin-inline: -1.5rem;
 }
 
-.main-header nav {
-	font-size: .9rem;
+.main-header nav,
+.main-header .btn-cta {
+	font-size: .7rem;
 	font-weight: 400;
 }
 
@@ -432,7 +444,15 @@ canvas {
 .main-header nav > ul{
 	display: flex;
 	align-items: center;
-	gap: 2rem;
+	gap: 1rem;
+}
+
+
+.main-header nav > ul > .nav-link {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: .5rem;
 }
 
 
@@ -441,6 +461,7 @@ canvas {
 	position: absolute;
 	top: 148%;
 	left: 0;
+	width: 14rem;
 	border-radius: var(--radius-card2);
 	border: 1px solid var(--clr-blue2-light);
 	display: flex;
@@ -448,18 +469,11 @@ canvas {
 	align-items: center;
 	gap: 1rem;
 	padding: .8rem;
-	/* background-image: linear-gradient(
-		--clr-gray2,
-		--clr-gray2
-	); */
-	/* backdrop-filter: blur(10px); */
 
-	/* background: var(--clr-blue2-deep); */
-	background: var(--clr-dark1);
 	background-image: linear-gradient(
         240deg,
-        var(--clr-blue6-light) -10% 70%,
-        var(--clr-blue2-light) 110%
+        var(--clr-navy2) -10% 70%,
+        var(--clr-navy2) 110%
     );
 
 	display: none;
@@ -485,11 +499,6 @@ canvas {
 	position: absolute;
 } */
 
-.main-header nav > ul > li{
-	position: relative;
-}
-
-
 
 /* Define the style for the dark navigation state */
 .main-header.nav-dark nav .btn-nav,
@@ -502,3 +511,16 @@ canvas {
 	color: var(--clr-blue2) !important;
 	transition: color .3s ease;
 } */
+
+
+
+/* Header Buttons */
+.main-header .main-header__buttons {
+	display: flex;
+	align-items: center;
+}
+
+.main-header nav svg,
+.main-header__buttons .btn-menu {
+	display: none;
+}

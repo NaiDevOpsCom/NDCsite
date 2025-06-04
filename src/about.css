@@ -75,7 +75,7 @@
 
 
 
-.story .about-card:nth-child(1) {
+.objectives-img {
 	display: grid;
 	place-items: center;
 }
@@ -392,10 +392,11 @@
 	margin-bottom: 3rem;
 }
 
-.partner-cards {
+.partner-cards,
+.reviews {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(15rem, 17rem));
-	justify-content: space-around;
+	grid-template-columns: repeat(auto-fit, minmax(13rem, 17rem));
+	justify-content: center;
 	gap: 2rem;
 }
 
@@ -581,12 +582,16 @@
 
 
 /* REVIEWS */
-.reviews {
+.community-reviews h2 {
+	line-height: 1.2;
+}
+
+/* .reviews {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(20rem, 30rem));
+	grid-template-columns: repeat(auto-fit, minmax(15rem, 30rem));
 	justify-content: space-around;
 	gap: 4rem;
-}
+} */
 
 .review {
 	border: 1px solid var(--clr-gray);
@@ -739,7 +744,7 @@ footer .btn-nav::before {
 .footer-title h1 {
 	/* border: 2px solid lime; */
 	text-align: center;
-	font-size: 10rem;
+	font-size: 14rem;
 	line-height: .75;
 	background: var(--clr-black);
 	letter-spacing: 1rem;
