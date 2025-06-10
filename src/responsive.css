@@ -3,12 +3,22 @@
 /* MEDIA QUERIES */
 /* 2xl */
 @media (max-width: 1536px) {
+	/* .partner-cards,
+	.reviews {
+		grid-template-columns: repeat(auto-fit, minmax(13rem, 30rem));
+		gap: 1rem;
+	} */
+
 	/* Footer */
 	.footer-title h1 {
 		font-size: 12.5rem;
 		/* letter-spacing: 0rem; */
 	}
 }
+
+
+
+
 
 
 /* xl */
@@ -19,6 +29,9 @@
 		/* letter-spacing: 0rem; */
 	}
 }
+
+
+
 
 
 /* lg */
@@ -38,7 +51,7 @@
 
 	.partner-cards,
 	.reviews {
-		grid-template-columns: repeat(auto-fit, minmax(13rem, 16rem));
+		grid-template-columns: repeat(auto-fit, minmax(13rem, 24rem));
 		gap: 1rem;
 	}
 

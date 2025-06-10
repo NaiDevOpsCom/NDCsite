@@ -586,12 +586,10 @@
 	line-height: 1.2;
 }
 
-/* .reviews {
-	display: grid;
+.reviews {
 	grid-template-columns: repeat(auto-fit, minmax(15rem, 30rem));
-	justify-content: space-around;
-	gap: 4rem;
-} */
+	/* gap: 4rem; */
+}
 
 .review {
 	border: 1px solid var(--clr-gray);

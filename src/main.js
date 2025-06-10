@@ -276,7 +276,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	
 	const imgOptions = {
 		threshold: 0,
-		rootMargin: "0px 600px 600px 0px"
+		rootMargin: "600px 600px 600px 600px"
 	}
 
 	const lazyLoadObserver = new IntersectionObserver((entries, lazyLoadObserver) => {
