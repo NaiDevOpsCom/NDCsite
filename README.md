@@ -1,12 +1,12 @@
-# Nairobi DevOps Community Platform (Frontend Only)
+# Nairobi DevOps Community
 
-A modern, responsive frontend web application for the Nairobi DevOps Community. Built with React, TypeScript, Vite, and Tailwind CSS.
+A modern, responsive web application for the Nairobi DevOps Community. Built with React, TypeScript, Vite, and Tailwind CSS.
 
 ---
 
 ## Table of Contents
 
-- [Nairobi DevOps Community Platform (Frontend Only)](#nairobi-devops-community-platform-frontend-only)
+- [Nairobi DevOps Community](#nairobi-devops-community)
   - [Table of Contents](#table-of-contents)
   - [About](#about)
   - [Features](#features)
@@ -71,9 +71,6 @@ The `client/src/data/` directory contains static data used throughout the applic
 - **galleryData.ts**: Image URLs and metadata for the gallery section
 - **partnersData.ts**: Information about community partners and sponsors
 - **whatWeDoData.ts**: Details about the community's activities and offerings
-
-These files export arrays or objects that are imported by React components to render content. This approach keeps the codebase modular and makes it easy to update or expand static content without backend dependencies.
-
 ---
 
 ## Getting Started
@@ -88,7 +85,7 @@ These files export arrays or objects that are imported by React components to re
 1. **Clone the repository:**
    ```bash
    git clone <repo-url>
-   cd NairobiDevOps-1
+   cd NDCsite
    ```
 
 2. **Install dependencies:**
@@ -100,7 +97,7 @@ These files export arrays or objects that are imported by React components to re
    ```bash
    npm run dev
    ```
-   - The app will be available at `http://localhost:5173` (default Vite port).
+   - The app will be available at `http://localhost:5173` or `http://localhost:4000` (default Vite port).
 
 4. **Build for production:**
    ```bash
@@ -130,7 +127,7 @@ To contribute, please follow these steps:
   1. Clone the repository:
      ```bash
      git clone <repo-url>
-     cd NDCSite-2025
+     cd NDCsite
      ```
   2. Create a new feature branch:
      ```bash
