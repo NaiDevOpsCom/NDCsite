@@ -1,0 +1,29 @@
+name: Sync GitHub master to GitLab master
+
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0  # Ensures not a shallow clone, so push works
+
+      - name: Set up Git identity
+        run: |
+          git config --global user.email "jumalawrence98@gmail.com"
+          git config --global user.name "Jumalaw98"
+      - name: Add GitLab remote
+        run: |
+          git remote add gitlab https://oauth2:${{ secrets.GITLAB_TOKEN_STAGE }}@gitlab.com/jumalaw98/ndc-website-test.git
+          
+      - name: Sync with GitLab main and push
+        run: |
+          git fetch gitlab main || true
+          git rebase gitlab/main || git merge gitlab/main || true
+          git push gitlab HEAD:main
