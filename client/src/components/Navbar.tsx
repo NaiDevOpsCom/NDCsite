@@ -25,13 +25,13 @@ export default function Navbar() {
   };
 
   return (
-    <header className="bg-background border-b border-border sticky top-0 z-50 transition-colors duration-300">
+    <header className="bg-[#F5F5F580] border-b border-border sticky top-0 z-50 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20">
           <div className="flex items-center">
             <div className="flex-shrink-0">
               <a href="/">
-                <img src="https://res.cloudinary.com/nairobidevops/image/upload/v1751295185/My%20Brand/devOpsLogo-EpoD6axe_wgwtya.png" alt="Nairobi DevOps" className="w-14 h-14 object-contain" />
+                <img src="https://res.cloudinary.com/nairobidevops/image/upload/v1751295185/My%20Brand/devOpsLogo-EpoD6axe_wgwtya.png" alt="Nairobi DevOps" className="w-20 h-20 object-contain" />
               </a>
             </div>
             

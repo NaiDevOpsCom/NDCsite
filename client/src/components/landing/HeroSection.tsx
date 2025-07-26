@@ -7,7 +7,7 @@ export default function HeroSection() {
       id="home" 
       className="relative min-h-screen flex items-center justify-center py-20 overflow-hidden"
       style={{
-        backgroundImage: "url('/src/assets/images/IMG_8326 2.png')",
+        backgroundImage: "url(https://pbs.twimg.com/media/GazTq0aaMAAFNSa?format=jpg&name=large)",
         
         backgroundSize: "cover",
         backgroundPosition: "center",
@@ -18,7 +18,7 @@ export default function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="fade-in-up">
         <h1 className="text-l md:text-2xl lg:text-3xl font-bold text-white mb-6 leading-tight">
-              Innovate. Empower. Grow.
+              Innovate . Empower . Grow.
           </h1>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
             Welcome To <span className="text-primary">Nairobi DevOps Community</span>
@@ -26,8 +26,8 @@ export default function HeroSection() {
           <p className="text-lg md:text-xl text-gray-200 mb-8 leading-relaxed max-w-3xl mx-auto">
           Promoting Collaboration, Innovation and best practices within the DevOps industry in Nairobi and beyond.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="flex items-center text-lg px-8 py-4" onClick={() => {
+          <div className="flex flex-col sm:flex-row gap-4 justify-center ">
+            <Button size="lg" className="flex items-center text-lg px-8 py-4 hover:bg-[#023047] transition-colors duration-200" onClick={() => {
               window.location.href = '/join';
             }}>
               <Users className="mr-2 h-5 w-5" />

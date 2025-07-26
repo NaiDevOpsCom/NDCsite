@@ -7,7 +7,7 @@ export default function WhatWeDo() {
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: true,
     align: 'start',
-    slidesToScroll: 2,
+    slidesToScroll: 3,
   });
 
   const [activeIndex, setActiveIndex] = useState(0);
@@ -34,10 +34,10 @@ export default function WhatWeDo() {
     };
   }, [emblaApi]);
 
-  // Group cards into pairs
-  const cardPairs = [];
-  for (let i = 0; i < whatWeDoData.length; i += 2) {
-    cardPairs.push(whatWeDoData.slice(i, i + 2));
+  // Group cards into triplets
+  const cardTriplets = [];
+  for (let i = 0; i < whatWeDoData.length; i += 3) {
+    cardTriplets.push(whatWeDoData.slice(i, i + 3));
   }
 
   return (
@@ -49,11 +49,13 @@ export default function WhatWeDo() {
             We’re more than a meetup—we’re a movement. Nairobi DevOps Community exists to empower, connect, and grow the next generation of tech talent through:
           </p>
         </div>
+        
+        {/* carousel  */}
         <div className="overflow-hidden" ref={emblaRef}>
           <div className="flex">
-            {cardPairs.map((pair, idx) => (
+            {cardTriplets.map((triplet, idx) => (
               <div key={idx} className="flex min-w-full gap-8 justify-center">
-                {pair.map((service, index) => (
+                {triplet.map((service, index) => (
                   <Card key={index} className="bg-[#e6f0fa] rounded-lg shadow-md border-0 w-full max-w-md">
                     <CardContent className="p-8 text-center flex flex-col items-center">
                       <div className="w-10 h-10 mb-4 flex items-center justify-center">
@@ -72,7 +74,7 @@ export default function WhatWeDo() {
         </div>
         {/* Dot indicator for carousel/pagination */}
         <div className="flex justify-center mt-8 space-x-2">
-          {cardPairs.map((_, idx) => (
+          {cardTriplets.map((_, idx) => (
             <span
               key={idx}
               className={`w-3 h-3 rounded-full inline-block transition-colors duration-300 ${
