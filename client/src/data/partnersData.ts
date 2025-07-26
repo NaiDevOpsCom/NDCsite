@@ -1,7 +1,7 @@
 export const partnersData = [
   {
     name: "DEIMOS",
-    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1752148496/35c51b621662f41a63a6219e4fdfb2a8_ril0ht.png",
+    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1753531298/12_rxpcu2.svg",
     website: "https://www.deimos.io/m",
   },
   {
@@ -25,7 +25,7 @@ export const partnersData = [
     website: "https://www.jetbrains.com/",
   },
   {
-    name: "Moringa Sch",
+    name: "Moringa School",
     logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1752047505/5_pbskkc.svg",
     website: "https://moringaschool.com/",
   },
@@ -38,5 +38,15 @@ export const partnersData = [
     name: "Angani Kenya",
     logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1752047504/8_umfe7i.svg",
     website: "https://angani.co/",
+  },
+  {
+    name: "Devligence",
+    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1753531298/11_benlxm.svg",
+    website: "https://devligence.com/",
+  },
+  {
+    name: "Datacamp",
+    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1753531297/13_wegev5.svg",
+    website: "https://www.datacamp.com/",
   },
 ]; 
