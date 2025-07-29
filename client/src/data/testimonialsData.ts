@@ -23,4 +23,20 @@ export const testimonials = [
     avatar: "DO",
     avatarColor: "bg-purple-500",
   },
+  {
+    name: "Sam Mwangi",
+    title: "Software Developer",
+    quote:
+      "This Community has catalyzed my DevOps journey, offering invaluable support, knowledge sharing, and networking opportunities for growth, it Simplified the Complex",
+    avatar: "SM",
+    avatarColor: "bg-purple-500",
+  },
+  {
+    name: "Felix Jumason",
+    title: "Software Developer",
+    quote:
+      "Excited to be Nairobi DevOps' Campus Ambassador! Impactful learning & empowering others in DevOps at my campus!",
+    avatar: "FJ",
+    avatarColor: "bg-primary",
+  },
 ]; 

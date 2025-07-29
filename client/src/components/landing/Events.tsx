@@ -32,8 +32,8 @@ export default function Events() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Events & Meetups</h2>
-          <h2 className="text-3xl md:text-4xl font-bold text-muted mb-4">Workshops, Talks & Real-World Collaboration</h2>
-          <p className="text-lg text-muted ">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Workshops, Talks & Real-World Collaboration</h2>
+          <p className="text-lg text-white ">
           Join us for hands-on sessions, tech talks, and community meetups designed to sharpen your skills and grow your DevOps journey.
           </p>
         </div>

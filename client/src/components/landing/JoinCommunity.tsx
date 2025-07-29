@@ -6,7 +6,7 @@ export default function JoinCommunity() {
     <section 
       className="relative py-20 overflow-hidden"
       style={{
-        backgroundImage: "url('/src/assets/images/joinus.jpg')",
+        backgroundImage: "url('https://pbs.twimg.com/media/Gw1gwJhWsAAZcBo?format=jpg&name=large')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat"
