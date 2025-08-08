@@ -6,6 +6,7 @@ import Partners from "@/components/landing/Partners";
 import Events from "@/components/landing/Events";
 import Testimonials from "@/components/landing/Testimonials";
 import Gallery from "@/components/landing/Gallery";
+import FAQSection from "@/components/landing/FAQSection";
 import JoinCommunity from "@/components/landing/JoinCommunity";
 import Footer from "@/components/Footer";
 
@@ -20,6 +21,8 @@ export default function Home() {
       <Events />
       <Testimonials />
       <Gallery />
+
+      <FAQSection />
       <JoinCommunity />
       <Footer />
     </div>

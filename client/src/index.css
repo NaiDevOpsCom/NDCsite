@@ -24,6 +24,8 @@
   --ring: hsl(207, 90%, 54%);
   --radius: 0.5rem;
   --nairobi-dark: #023047;
+  --faq-bg: hsla(209, 56%, 88%, 1);
+  --faq-text: #000000;
 }
 
 .dark {
@@ -39,7 +41,7 @@
   --input: hsl(240, 3.7%, 15.9%);
   --primary: hsl(207, 90%, 54%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(158, 64%, 52%);
+  --secondary: hsla(0, 0%, 20%, 1);
   --secondary-foreground: hsl(0, 0%, 100%);
   --accent: hsl(240, 3.7%, 15.9%);
   --accent-foreground: hsl(0, 0%, 98%);
@@ -47,6 +49,8 @@
   --destructive-foreground: hsl(0, 0%, 98%);
   --ring: hsl(240, 4.9%, 83.9%);
   --nairobi-dark: #023047;
+  --faq-bg: #333333;
+  --faq-text: #ffffff;
 }
 
 .text-nairobi-dark {
