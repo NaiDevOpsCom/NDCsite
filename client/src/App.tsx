@@ -6,6 +6,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import Home from "@/pages/Home";
 import AboutUs from "@/pages/AboutUs";
+import FAQPage from "@/pages/FAQPage";
+
 import NotFound from "@/pages/not-found";
 
 import { Analytics } from '@vercel/analytics/react';
@@ -14,7 +16,10 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+
       <Route path="/about" component={AboutUs} />
+
+      <Route path="/faqpage" component={FAQPage} />
       <Route component={NotFound} />
     </Switch>
   );

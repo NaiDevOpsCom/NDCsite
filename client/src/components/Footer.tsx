@@ -16,6 +16,7 @@ export default function Footer() {
             </div>
             <div className="font-bold mb-1 mt-4 text-base">Our Affiliates</div>
             <div className="text-sm mb-2 text-[#444]">In collaboration with <a href="https://africadevops.org" target="_blank" rel="noopener noreferrer" className="text-[#219EBC] underline">Africa DevOps Summit</a></div>
+           
             <div className="flex flex-row items-center space-x-5 mt-6 mb-2">
               <a href="https://x.com/nairobidevops" target="_blank" rel="noopener noreferrer" aria-label="X"><svg className="h-5 w-5 text-[#22223B] hover:text-[#219EBC] transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M17.53 2.477h3.924l-8.56 9.85 10.09 13.196h-7.98l-6.25-8.19-7.16 8.19H.07l9.13-10.51L0 2.477h8.13l5.77 7.57zm-1.13 17.03h2.17L7.1 4.36H4.8z"/></svg></a>
               <a href="https://www.linkedin.com/company/nairobidevops/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><Linkedin className="h-5 w-5 text-[#22223B] hover:text-[#219EBC] transition-colors" /></a>

@@ -26,7 +26,7 @@ export default function JoinCommunity() {
         <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
           <Button
             size="lg"
-            className="bg-primary text-white flex items-center text-lg px-8 py-4 transition-all duration-300 shadow-lg hover:shadow-xl relative after:absolute after:left-0 after:bottom-0 after:w-full after:h-1 after:bg-white after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 after:origin-left overflow-hidden"
+            className="flex items-center text-lg px-8 py-4 hover:bg-[#023047] transition-colors duration-200 overflow-hidden"
             onClick={() => { window.location.href = "/join"; }}
           >
             <Users className="mr-3 h-5 w-5" />
@@ -35,7 +35,7 @@ export default function JoinCommunity() {
           <Button
             size="lg"
             variant="outline"
-            className="flex items-center text-lg px-8 py-4 transition-all duration-300 shadow-lg hover:shadow-xl relative after:absolute after:left-0 after:bottom-0 after:w-full after:h-1 after:bg-[#0A66C2] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 after:origin-left overflow-hidden"
+            className="flex items-center text-lg px-8 py-4 bg-white/10 border-white/20 text-white hover:bg-white hover:text-black overflow-hidden"
             onClick={() => window.open("https://www.linkedin.com/company/nairobidevops/", "_blank", "noopener,noreferrer")}
           >
             <Linkedin className="mr-3 h-5 w-5" />
@@ -44,7 +44,7 @@ export default function JoinCommunity() {
           <Button
             size="lg"
             variant="outline"
-            className="flex items-center text-lg px-8 py-4 transition-all duration-300 shadow-lg hover:shadow-xl relative after:absolute after:left-0 after:bottom-0 after:w-full after:h-1 after:bg-[#1DA1F2] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 after:origin-left overflow-hidden"
+            className="flex items-center text-lg px-8 py-4 bg-white/10 border-white/20 text-white hover:bg-white hover:text-black overflow-hidden"
             onClick={() => window.open("https://x.com/nairobidevops", "_blank", "noopener,noreferrer")}
           >
             <X className="mr-3 h-5 w-5" />
