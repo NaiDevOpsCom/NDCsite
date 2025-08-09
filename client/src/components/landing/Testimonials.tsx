@@ -105,9 +105,9 @@ export default function Testimonials() {
           </div>
 
           {/* Slide Counter */}
-          <div className="text-center mt-4 text-sm text-muted-foreground">
+          {/* <div className="text-center mt-4 text-sm text-muted-foreground">
             {currentSlide + 1} of {totalSlides}
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

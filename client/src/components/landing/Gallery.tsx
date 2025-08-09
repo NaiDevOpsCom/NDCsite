@@ -6,7 +6,7 @@ export default function Gallery() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Snapshots of Our Journey</h2>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-lg text-black">
             Explore moments from our Events, MeetUps, workshops, community events, and Collaborations
           </p>
         </div>

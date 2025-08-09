@@ -26,7 +26,7 @@ export const partnersData = [
   },
   {
     name: "Moringa School",
-    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1752047505/5_pbskkc.svg",
+    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1754735307/moringa_jnpf1j.svg",
     website: "https://moringaschool.com/",
   },
   {
@@ -45,8 +45,13 @@ export const partnersData = [
     website: "https://devligence.com/",
   },
   {
-    name: "Datacamp",
-    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1753531297/13_wegev5.svg",
+    name: "Datacamp-donates",
+    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1754735733/datacamp-donates_jvmoab.svg",
     website: "https://www.datacamp.com/",
+  },
+  {
+    name: "DevOsps Days",
+    logo: "https://res.cloudinary.com/nairobidevops/image/upload/v1753592113/devopsdays_nespct.svg",
+    website: "https://devopsdays.org/",
   },
 ]; 

@@ -37,8 +37,12 @@ export default function Events() {
           Join us for hands-on sessions, tech talks, and community meetups designed to sharpen your skills and grow your DevOps journey.
           </p>
         </div>
+          <h3 className="text-2xl md:text-3xl font-bold text-primary text-center mb-12">
+            Featured Events
+          </h3>
         
         <div className="grid md:grid-cols-2 gap-8">
+        
           {events.map((event, index) => (
             <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow">
               <img 
@@ -68,11 +72,82 @@ export default function Events() {
           ))}
         </div>
         
+        {/* Upcoming Events Section */}
+        <div className="mt-16">
+          <h3 className="text-2xl md:text-3xl font-bold text-primary text-center mb-12">
+            Upcoming Events
+          </h3>
+          
+          <div className="grid md:grid-cols-3 gap-6">
+            {/* Automation Night */}
+            <Card className="bg-[#d3d3d3] dark:bg-gray-800 hover:shadow-xl transition-shadow">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-semibold text-center mb-4 text-foreground">
+                  Automation Night
+                </h4>
+                <p className="text-muted-foreground text-sm text-center mb-4">
+                  Online. Explore CI/CD pipelines and workflow hacks with guest engineers.
+                </p>
+                <div className="text-center mb-4">
+                  <p className="font-semibold text-foreground">Thursday, August 1st 2025</p>
+                </div>
+                <div className="text-center">
+                  <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+                    Join Us
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Hands-On Workshop */}
+            <Card className="bg-[#d3d3d3] dark:bg-gray-800 hover:shadow-xl transition-shadow">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-semibold text-center mb-4 text-foreground">
+                  Hands-On Workshop: Kubernetes Basics
+                </h4>
+                <p className="text-muted-foreground text-sm text-center mb-4">
+                  JKUAT Innovation Centre. For beginners and curious minds – bring your laptop and dive in.
+                </p>
+                <div className="text-center mb-4">
+                  <p className="font-semibold text-foreground">Saturday, August 10th 2025</p>
+                </div>
+                <div className="text-center">
+                  <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+                    Sign Up
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* DevOps Social Hour */}
+            <Card className="bg-[#d3d3d3] dark:bg-gray-800 hover:shadow-xl transition-shadow">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-semibold text-center mb-4 text-foreground">
+                  DevOps Social Hour
+                </h4>
+                <p className="text-muted-foreground text-sm text-center mb-4">
+                  The Alchemist, Westlands. Casual meetup, tech banter, and a chance to grow your network. Find us on us
+                </p>
+                <div className="text-center mb-4">
+                  <p className="font-semibold text-foreground">Friday, August 15th 2025</p>
+                </div>
+                <div className="text-center">
+                  <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+                    RSVP
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+
         <div className="text-center mt-12">
-          <Button variant="outline" size="lg">
-            View All Events
+          <Button variant="outline" size="lg" className="text-white border-white hover:bg-white ">
+            View Our Events
           </Button>
         </div>
+
+        
       </div>
     </section>
   );
