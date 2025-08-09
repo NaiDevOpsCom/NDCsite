@@ -108,7 +108,23 @@ const objectivesData = [
               <p>
               Discover what fuels our community—from shared learning to lasting impact.
               </p>
-              <div className="relative bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden aspect-video">
+
+
+              <div className="relative">
+            <div className="relative aspect-video bg-muted rounded-2xl overflow-hidden shadow-2xl">
+              <iframe
+                src="https://www.youtube.com/embed/TLbR9oIszas"
+                title="About Nairobi DevOps"
+                className="w-full h-full rounded-2xl"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          </div>
+
+
+              {/* <div className="relative bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden aspect-video">
                 {isVideoPlaying ? (
                   <ReactPlayer
                     url="https://www.youtube.com/watch?v=TLbR9oIszas"
@@ -119,12 +135,16 @@ const objectivesData = [
                     onEnded={() => setIsVideoPlaying(false)}
                     config={{
                       youtube: {
-                        // playerVars removed due to type error
-                        // You can add supported options here if needed
-                      }
+                        playerVars: {
+                          autoplay: 1,
+                          modestbranding: 1,
+                          rel: 0,
+                        },
+                      },
                     }}
                   />
-                ) : (
+                ) 
+                : (
                   <div className="absolute inset-0 bg-gray-200 dark:bg-gray-700 flex items-center justify-center">
                     <Button
                       size="lg"
@@ -134,8 +154,9 @@ const objectivesData = [
                       <Play className="h-8 w-8 ml-1" />
                     </Button>
                   </div>
-                )}
-              </div>
+                )
+                }
+              </div> */}
               
             </div>
           </div>
