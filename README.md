@@ -150,3 +150,156 @@ To contribute, please follow these steps:
 ## License
 
 This project is licensed under the MIT License. 
+
+
+
+
+width: 327;
+height: 160;
+angle: 0 deg;
+opacity: 1;
+top: 322px;
+left: 99px;
+padding-top: 10px;
+padding-right: 21px;
+padding-bottom: 10px;
+padding-left: 21px;
+gap: 8px;" 
+
+<!-- css  -->
+/*  Floating detail Frame */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 10px 21px;
+gap: 8px;
+
+position: absolute;
+width: 327px;
+height: 160px;
+left: 99px;
+top: 322px;
+
+background: #D1E2F2;
+
+
+/* member name */
+
+width: 285px;
+height: 41px;
+position: absolute;
+width: 198px;
+height: 41px;
+left: 0px;
+top: 0px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 41px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* identical to box height, or 171% */
+
+color: #000000;
+
+
+
+/* Member title */
+
+width: 99px;
+height: 41px;
+position: absolute;
+width: 99px;
+height: 41px;
+left: 0px;
+top: 0px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 41px;
+/* identical to box height, or 171% */
+
+color: #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+/* team social icons */
+
+width: 140px;
+height: 31px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* X */
+
+position: absolute;
+width: 30px;
+height: 31px;
+left: 21px;
+top: 113.5px;
+
+
+/* LinkedIn */
+
+position: absolute;
+width: 30px;
+height: 31px;
+left: 76px;
+top: 113.5px;
+
+
+/* Instagram Circle */
+
+position: absolute;
+width: 30px;
+height: 31px;
+left: 131px;
+top: 113.5px;
+
+
+                 <div className="absolute bottom-0 left-0 right-0 bg-[#D1E2F2] rounded-t-lg shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 w-full h-40">
+                   <div className="flex flex-col justify-center items-start px-5 py-2.5 gap-2 h-full">
+                     <h3 className="font-poppins font-bold text-2xl leading-[41px] text-black flex-none order-0 self-stretch flex-grow-0">
+                       {member.name}
+                     </h3>
+                     <p className="font-poppins font-normal text-2xl leading-[41px] text-black flex-none order-1 flex-grow-0">
+                       {member.title}
+                     </p>
+                     <div className="flex space-x-4 flex-none order-2 flex-grow-0">
+                       <a href={member.twitter} className="w-[30px] h-[31px] flex items-center justify-center text-black hover:text-blue-400 transition-colors">
+                         <X className="h-5 w-5" />
+                       </a>
+                       <a href={member.linkedin} className="w-[30px] h-[31px] flex items-center justify-center text-black hover:text-blue-600 transition-colors">
+                         <Linkedin className="h-5 w-5" />
+                       </a>
+                       <a href={member.website} className="w-[30px] h-[31px] flex items-center justify-center text-black hover:text-gray-600 transition-colors">
+                         <Globe className="h-5 w-5" />
+                       </a>
+                     </div>
+                   </div>
+                 </div>
+
+
+                 help me update the floating section to have bg color of, "bg-[#D1E2F2]" reduce the widith to be flexible to increase or reduce depending on inside content lenghth 

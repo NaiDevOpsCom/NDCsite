@@ -1,9 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --background: hsl(0, 0%, 100%);
+  --background: hsl(0, 0%, 100%); 
   --foreground: hsl(240, 10%, 3.9%);
   --muted: hsla(0, 0%, 0%, 0.2);
   --muted-foreground: hsl(215, 16%, 47%);
@@ -30,6 +32,7 @@
 
 .dark {
   --background: hsl(240, 10%, 3.9%);
+  --background-secondary: #898E99;
   --foreground: hsl(0, 0%, 98%);
   --muted: hsl(240, 3.7%, 15.9%);
   --muted-foreground: hsl(240, 5%, 64.9%);
@@ -55,6 +58,16 @@
 
 .text-nairobi-dark {
   color: var(--nairobi-dark) !important;
+}
+
+.figma-heading {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 36px;
+  line-height: 41px;
+  letter-spacing: 0%;
+  color: rgba(0, 0, 0, 0.7); /* #000000B2 equivalent */
 }
 
 @layer base {

@@ -61,6 +61,9 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
+        ndc: {
+          darkblue: '#023047',
+        },
       },
       keyframes: {
         "accordion-down": {
