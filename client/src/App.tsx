@@ -8,6 +8,8 @@ import Home from "@/pages/Home";
 import AboutUs from "@/pages/AboutUs";
 import NotFound from "@/pages/not-found";
 
+import { Analytics } from '@vercel/analytics/react';
+
 function Router() {
   return (
     <Switch>
@@ -25,6 +27,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <Router />
+           <Analytics />
         </TooltipProvider>
       </ThemeProvider>
     </QueryClientProvider>
